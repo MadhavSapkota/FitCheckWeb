@@ -504,3 +504,264 @@
 2026-11-29 02:34:51,211 INFO seo_agent: Shortlisted 3 qualifying keywords (of 1054 ideas)
 2026-11-29 02:34:51,213 INFO seo_agent: Keyword agent: 1126 ideas, 1054 relevant, 3 shortlisted
 2026-11-29 02:34:51,214 INFO seo_agent: Global discovery: 10 markets, 1 eligible keywords (0 stage-1 with opportunity >= 60, 0 stage-2 fallback with >= 40)
+2026-11-29 04:12:34,041 INFO seo_agent: Search Console: 28d clicks=1 impressions=530
+2026-11-29 04:12:35,915 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:41,089 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:43,077 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:45,712 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:46,679 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:47,655 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:48,644 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:50,795 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:51,504 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:52,035 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:54,217 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:12:54,927 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:13:04,445 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:14:02,640 INFO seo_agent: Shortlisted 10 qualifying keywords (of 1643 ideas)
+2026-11-29 04:14:02,642 INFO seo_agent: Keyword agent: 2052 ideas, 1643 relevant, 10 shortlisted
+2026-11-29 04:14:03,638 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:04,220 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:06,043 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:08,506 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:09,466 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:10,302 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:11,223 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:13,322 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:13,855 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:14,313 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:16,963 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:17,770 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:14:23,039 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:15:17,309 INFO seo_agent: Shortlisted 2 qualifying keywords (of 1664 ideas)
+2026-11-29 04:15:17,311 INFO seo_agent: Keyword agent: 2052 ideas, 1664 relevant, 2 shortlisted
+2026-11-29 04:15:18,207 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:18,848 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:20,445 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:22,919 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:23,864 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:24,883 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:25,607 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:27,856 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:28,463 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:29,055 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:31,562 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:32,209 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:15:36,780 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:16:32,634 INFO seo_agent: Shortlisted 0 qualifying keywords (of 1642 ideas)
+2026-11-29 04:16:32,636 INFO seo_agent: Keyword agent: 2052 ideas, 1642 relevant, 0 shortlisted
+2026-11-29 04:16:33,790 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:34,361 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:36,080 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:38,873 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:39,905 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:40,771 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:41,641 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:44,465 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:45,021 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:45,447 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:47,768 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:48,496 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:16:53,405 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:17:48,551 INFO seo_agent: Shortlisted 0 qualifying keywords (of 1659 ideas)
+2026-11-29 04:17:48,553 INFO seo_agent: Keyword agent: 2049 ideas, 1659 relevant, 0 shortlisted
+2026-11-29 04:17:49,563 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:17:50,266 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:17:51,992 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:17:55,005 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:17:55,913 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:17:56,825 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:17:57,823 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:18:00,013 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:18:00,554 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:18:01,100 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:18:04,259 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:18:04,848 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:18:08,966 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:19:01,683 INFO seo_agent: Shortlisted 0 qualifying keywords (of 1655 ideas)
+2026-11-29 04:19:01,685 INFO seo_agent: Keyword agent: 2051 ideas, 1655 relevant, 0 shortlisted
+2026-11-29 04:19:02,548 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:03,141 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:05,011 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:07,328 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:08,350 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:09,166 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:09,933 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:11,902 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:12,481 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:12,920 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:15,421 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:16,023 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:19:20,547 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:20:16,310 INFO seo_agent: Shortlisted 0 qualifying keywords (of 1660 ideas)
+2026-11-29 04:20:16,312 INFO seo_agent: Keyword agent: 2052 ideas, 1660 relevant, 0 shortlisted
+2026-11-29 04:20:17,186 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:17,728 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:19,524 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:21,806 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:32,449 ERROR seo_agent: Google Ads Keyword Planner failed: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v26.errors.GoogleAdsFailure"
+value: "\n-\n\002X\002\022\'Too many requests. Retry in 30 seconds.\022\026mnYUw0guM8KATDG1ooZJ4Q"
+]
+2026-11-29 04:20:43,026 ERROR seo_agent: Google Ads Keyword Planner failed: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v26.errors.GoogleAdsFailure"
+value: "\n-\n\002X\002\022\'Too many requests. Retry in 30 seconds.\022\026_QIlemjcZZKWAcC_Ezvyyw"
+]
+2026-11-29 04:20:44,009 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:45,918 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:46,459 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:47,002 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:49,660 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:50,251 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:20:53,763 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:21:42,989 INFO seo_agent: Shortlisted 4 qualifying keywords (of 1417 ideas)
+2026-11-29 04:21:42,991 INFO seo_agent: Keyword agent: 1743 ideas, 1417 relevant, 4 shortlisted
+2026-11-29 04:21:43,882 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:44,429 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:45,943 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:49,036 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:49,968 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:50,878 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:51,780 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:53,814 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:54,334 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:54,898 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:57,318 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:21:58,023 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:22:02,130 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:22:57,760 INFO seo_agent: Shortlisted 0 qualifying keywords (of 1652 ideas)
+2026-11-29 04:22:57,762 INFO seo_agent: Keyword agent: 2049 ideas, 1652 relevant, 0 shortlisted
+2026-11-29 04:22:58,619 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:22:59,407 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:01,055 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:05,412 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:06,337 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:07,169 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:07,917 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:15,334 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:15,911 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:16,411 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:18,712 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:19,362 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:23:24,659 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:24:19,797 INFO seo_agent: Shortlisted 1 qualifying keywords (of 1651 ideas)
+2026-11-29 04:24:19,800 INFO seo_agent: Keyword agent: 2049 ideas, 1651 relevant, 1 shortlisted
+2026-11-29 04:24:30,528 ERROR seo_agent: Google Ads Keyword Planner failed: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v26.errors.GoogleAdsFailure"
+value: "\n-\n\002X\002\022\'Too many requests. Retry in 30 seconds.\022\026x4tOzwUZq7rPfjs2i-0nuw"
+]
+2026-11-29 04:24:41,042 ERROR seo_agent: Google Ads Keyword Planner failed: 429 Resource has been exhausted (e.g. check quota). [type_url: "type.googleapis.com/google.ads.googleads.v26.errors.GoogleAdsFailure"
+value: "\n-\n\002X\002\022\'Too many requests. Retry in 30 seconds.\022\026rYynJnKjO0BO0TqTxdpDLA"
+]
+2026-11-29 04:24:42,824 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:24:45,439 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:24:46,284 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:24:47,127 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:24:47,890 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:24:50,401 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:24:56,196 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:24:56,682 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:24:58,931 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:24:59,560 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:25:03,798 INFO seo_agent: Google Ads Keyword Planner returned 151 ideas
+2026-11-29 04:25:46,766 INFO seo_agent: Shortlisted 1 qualifying keywords (of 1410 ideas)
+2026-11-29 04:25:46,768 INFO seo_agent: Keyword agent: 1754 ideas, 1410 relevant, 1 shortlisted
+2026-11-29 04:25:46,768 INFO seo_agent: Global discovery: 10 markets, 8 eligible keywords (0 stage-1 with opportunity >= 60, 0 stage-2 fallback with >= 40)
+2026-11-29 04:25:47,910 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:25:48,764 INFO seo_agent: Google Ads Keyword Planner returned 95 ideas
+2026-11-29 04:25:50,312 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:25:50,799 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:25:51,401 INFO seo_agent: Google Ads Keyword Planner returned 130 ideas
+2026-11-29 04:25:52,840 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:25:53,436 INFO seo_agent: Google Ads Keyword Planner returned 6 ideas
+2026-11-29 04:25:55,278 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:26:39,088 INFO seo_agent: Shortlisted 27 qualifying keywords (of 1073 ideas)
+2026-11-29 04:26:39,089 INFO seo_agent: Keyword agent: 1149 ideas, 1073 relevant, 27 shortlisted
+2026-11-29 04:26:40,216 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:26:40,887 INFO seo_agent: Google Ads Keyword Planner returned 80 ideas
+2026-11-29 04:26:42,426 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:26:42,848 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:26:48,505 INFO seo_agent: Google Ads Keyword Planner returned 130 ideas
+2026-11-29 04:26:50,757 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:26:51,556 INFO seo_agent: Google Ads Keyword Planner returned 3 ideas
+2026-11-29 04:26:53,643 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:27:35,629 INFO seo_agent: Shortlisted 4 qualifying keywords (of 1059 ideas)
+2026-11-29 04:27:35,630 INFO seo_agent: Keyword agent: 1131 ideas, 1059 relevant, 4 shortlisted
+2026-11-29 04:27:36,641 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:27:37,307 INFO seo_agent: Google Ads Keyword Planner returned 80 ideas
+2026-11-29 04:27:38,669 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:27:39,158 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:27:39,743 INFO seo_agent: Google Ads Keyword Planner returned 131 ideas
+2026-11-29 04:27:41,507 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:27:42,110 INFO seo_agent: Google Ads Keyword Planner returned 6 ideas
+2026-11-29 04:27:44,053 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:28:25,808 INFO seo_agent: Shortlisted 3 qualifying keywords (of 1059 ideas)
+2026-11-29 04:28:25,809 INFO seo_agent: Keyword agent: 1135 ideas, 1059 relevant, 3 shortlisted
+2026-11-29 04:28:27,248 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:28:27,908 INFO seo_agent: Google Ads Keyword Planner returned 80 ideas
+2026-11-29 04:28:29,480 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:28:29,980 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:28:30,728 INFO seo_agent: Google Ads Keyword Planner returned 130 ideas
+2026-11-29 04:28:32,329 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:28:32,855 INFO seo_agent: Google Ads Keyword Planner returned 3 ideas
+2026-11-29 04:28:35,451 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:29:17,669 INFO seo_agent: Shortlisted 3 qualifying keywords (of 1058 ideas)
+2026-11-29 04:29:17,670 INFO seo_agent: Keyword agent: 1131 ideas, 1058 relevant, 3 shortlisted
+2026-11-29 04:29:18,715 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:29:19,274 INFO seo_agent: Google Ads Keyword Planner returned 80 ideas
+2026-11-29 04:29:20,810 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:29:21,340 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:29:21,903 INFO seo_agent: Google Ads Keyword Planner returned 127 ideas
+2026-11-29 04:29:23,669 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:29:24,258 INFO seo_agent: Google Ads Keyword Planner returned 3 ideas
+2026-11-29 04:29:26,300 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:30:09,595 INFO seo_agent: Shortlisted 2 qualifying keywords (of 1055 ideas)
+2026-11-29 04:30:09,596 INFO seo_agent: Keyword agent: 1128 ideas, 1055 relevant, 2 shortlisted
+2026-11-29 04:30:10,659 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:30:11,280 INFO seo_agent: Google Ads Keyword Planner returned 95 ideas
+2026-11-29 04:30:12,959 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:30:13,536 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:30:14,262 INFO seo_agent: Google Ads Keyword Planner returned 124 ideas
+2026-11-29 04:30:16,132 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:30:16,621 INFO seo_agent: Google Ads Keyword Planner returned 6 ideas
+2026-11-29 04:30:19,065 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:31:04,566 INFO seo_agent: Shortlisted 2 qualifying keywords (of 1067 ideas)
+2026-11-29 04:31:04,567 INFO seo_agent: Keyword agent: 1143 ideas, 1067 relevant, 2 shortlisted
+2026-11-29 04:31:05,677 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:31:06,285 INFO seo_agent: Google Ads Keyword Planner returned 80 ideas
+2026-11-29 04:31:07,822 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:31:08,297 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:31:08,889 INFO seo_agent: Google Ads Keyword Planner returned 116 ideas
+2026-11-29 04:31:10,428 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:31:11,037 INFO seo_agent: Google Ads Keyword Planner returned 3 ideas
+2026-11-29 04:31:12,990 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:31:55,203 INFO seo_agent: Shortlisted 3 qualifying keywords (of 1046 ideas)
+2026-11-29 04:31:55,204 INFO seo_agent: Keyword agent: 1117 ideas, 1046 relevant, 3 shortlisted
+2026-11-29 04:31:56,316 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:31:56,967 INFO seo_agent: Google Ads Keyword Planner returned 80 ideas
+2026-11-29 04:31:58,598 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:31:59,127 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:31:59,859 INFO seo_agent: Google Ads Keyword Planner returned 128 ideas
+2026-11-29 04:32:01,524 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:32:02,263 INFO seo_agent: Google Ads Keyword Planner returned 3 ideas
+2026-11-29 04:32:04,543 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:32:46,404 INFO seo_agent: Shortlisted 2 qualifying keywords (of 1055 ideas)
+2026-11-29 04:32:46,406 INFO seo_agent: Keyword agent: 1129 ideas, 1055 relevant, 2 shortlisted
+2026-11-29 04:32:47,815 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:32:48,503 INFO seo_agent: Google Ads Keyword Planner returned 80 ideas
+2026-11-29 04:32:50,191 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:32:50,626 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:32:51,162 INFO seo_agent: Google Ads Keyword Planner returned 130 ideas
+2026-11-29 04:32:52,606 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:32:53,163 INFO seo_agent: Google Ads Keyword Planner returned 3 ideas
+2026-11-29 04:32:55,163 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:33:36,732 INFO seo_agent: Shortlisted 3 qualifying keywords (of 1058 ideas)
+2026-11-29 04:33:36,733 INFO seo_agent: Keyword agent: 1131 ideas, 1058 relevant, 3 shortlisted
+2026-11-29 04:33:38,189 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:33:39,107 INFO seo_agent: Google Ads Keyword Planner returned 80 ideas
+2026-11-29 04:33:40,673 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:33:41,225 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:33:41,865 INFO seo_agent: Google Ads Keyword Planner returned 125 ideas
+2026-11-29 04:33:43,634 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:33:44,205 INFO seo_agent: Google Ads Keyword Planner returned 3 ideas
+2026-11-29 04:33:46,699 INFO seo_agent: Google Ads Keyword Planner returned 150 ideas
+2026-11-29 04:34:29,237 INFO seo_agent: Shortlisted 3 qualifying keywords (of 1054 ideas)
+2026-11-29 04:34:29,238 INFO seo_agent: Keyword agent: 1126 ideas, 1054 relevant, 3 shortlisted
+2026-11-29 04:34:29,240 INFO seo_agent: Global discovery: 10 markets, 1 eligible keywords (0 stage-1 with opportunity >= 60, 0 stage-2 fallback with >= 40)
