@@ -894,5 +894,19 @@
   "url": null,
   "commit": null,
   "deploy": "n/a"
+ },
+ {
+  "date": "2026-12-04",
+  "recorded_at": "2026-12-05T02:48:26+00:00",
+  "run_id": "47464870683",
+  "run_url": "https://github.com/MadhavSapkota/FitCheckWeb/actions/runs/47464870683",
+  "outcome": "skipped_other",
+  "decision": "skip: 1 keyword(s) met the volume and LOW-competition requirements, but none could be selected: none reached ranking opportunity >= 40 with the fallback requirements, or they are competitor brands, so no difficult head term was auto-selected (best of them: 'short bob hair styles', 4,400/month in India, opportunity 50; fallback_requirements_not_met (clear search intent): not selected)",
+  "keyword": null,
+  "title": null,
+  "slug": null,
+  "url": null,
+  "commit": null,
+  "deploy": "n/a"
  }
 ]
