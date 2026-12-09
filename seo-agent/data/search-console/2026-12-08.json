@@ -1,0 +1,367 @@
+{
+  "end_date": "2026-12-06",
+  "totals_7d": {
+    "clicks": 0,
+    "impressions": 318,
+    "ctr": 0.0
+  },
+  "totals_28d": {
+    "clicks": 3,
+    "impressions": 1218,
+    "ctr": 0.0024630541871921183
+  },
+  "top_queries_28d": [
+    {
+      "query": "fit check",
+      "clicks": 1,
+      "impressions": 123,
+      "ctr": 0.008130081300813009,
+      "position": 24.048780487804876
+    },
+    {
+      "query": "fitcheck",
+      "clicks": 0,
+      "impressions": 42,
+      "ctr": 0,
+      "position": 16.952380952380953
+    },
+    {
+      "query": "virtual try on makeup",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 42.71875
+    },
+    {
+      "query": "virtual makeup try on",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": 0,
+      "position": 77.96666666666667
+    },
+    {
+      "query": "fit check look",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 7.296296296296297
+    },
+    {
+      "query": "makeup virtual try on",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 35.2962962962963
+    },
+    {
+      "query": "make up virtual try on",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 46.44
+    },
+    {
+      "query": "color matching clothes for ladies",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 10.227272727272727
+    },
+    {
+      "query": "what is the best makeup look for me quiz",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 85.47058823529412
+    },
+    {
+      "query": "hair porosity test",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 90.13333333333334
+    },
+    {
+      "query": "what should i wear today",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 29.466666666666665
+    },
+    {
+      "query": "makeup try on",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 50.61538461538461
+    },
+    {
+      "query": "what hairstyle suits me",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 64.6923076923077
+    },
+    {
+      "query": "virtual lipstick try on",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 72.54545454545455
+    },
+    {
+      "query": "fitcheckbyavi",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 7.7
+    },
+    {
+      "query": "foundation virtual try on",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 56.9
+    },
+    {
+      "query": "virtual foundation try on",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 58.5
+    },
+    {
+      "query": "virtual try on foundation",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 52
+    },
+    {
+      "query": "fit chek",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 15.88888888888889
+    },
+    {
+      "query": "try on makeup",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 17.666666666666668
+    },
+    {
+      "query": "how should i dress today",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 31.75
+    },
+    {
+      "query": "outfit check",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 63.125
+    },
+    {
+      "query": "styles for curly hair",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 63.25
+    },
+    {
+      "query": "what do i wear today",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 53
+    },
+    {
+      "query": "ai undertone detector",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 89.71428571428571
+    }
+  ],
+  "top_pages_28d": [
+    {
+      "page": "https://fitcheck-fashion.com/",
+      "clicks": 2,
+      "impressions": 328,
+      "ctr": 0.006097560975609756,
+      "position": 17.8109756097561
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/makeup-virtual-try-on-guide/",
+      "clicks": 0,
+      "impressions": 224,
+      "ctr": 0,
+      "position": 50.089285714285715
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-haircut-looks-good-on-me/",
+      "clicks": 0,
+      "impressions": 114,
+      "ctr": 0,
+      "position": 73.93859649122807
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-should-i-wear-today/",
+      "clicks": 0,
+      "impressions": 86,
+      "ctr": 0,
+      "position": 43.895348837209305
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/hair-styles-for-curly-hair/",
+      "clicks": 0,
+      "impressions": 83,
+      "ctr": 0,
+      "position": 51.433734939759034
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-makeup-suits-my-face/",
+      "clicks": 0,
+      "impressions": 55,
+      "ctr": 0,
+      "position": 67.69090909090909
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/does-my-outfit-look-good/",
+      "clicks": 0,
+      "impressions": 54,
+      "ctr": 0,
+      "position": 25.22222222222222
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/how-to-test-hair-porosity/",
+      "clicks": 0,
+      "impressions": 45,
+      "ctr": 0,
+      "position": 81.82222222222222
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/fitcheck-vs-fits/",
+      "clicks": 0,
+      "impressions": 42,
+      "ctr": 0,
+      "position": 8.142857142857142
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/color-matching-clothes-for-women/",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 9.67741935483871
+    },
+    {
+      "page": "https://fitcheck-fashion.com/ai-outfit-checker/",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 61.375
+    },
+    {
+      "page": "https://fitcheck-fashion.com/ai-hairstyle-try-on/",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 53.5
+    },
+    {
+      "page": "https://fitcheck-fashion.com/ai-skin-analysis/",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 62.85
+    },
+    {
+      "page": "https://fitcheck-fashion.com/ai-makeup-assistant/",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 61.421052631578945
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-color-undertones-do-i-have/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 59.46666666666667
+    },
+    {
+      "page": "https://fitcheck-fashion.com/digital-wardrobe/",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 34.714285714285715
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/haircut-for-round-face-men/",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "position": 48.27272727272727
+    },
+    {
+      "page": "https://fitcheck-fashion.com/virtual-outfit-try-on/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 40.875
+    },
+    {
+      "page": "https://fitcheck-fashion.com/privacy.html",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 25.166666666666668
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/how-to-organize-your-closet/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 22.5
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 26.25
+    },
+    {
+      "page": "https://fitcheck-fashion.com/how-it-works.html",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 36.75
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/best-style-apps/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 48.5
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/ai-clothing-try-on-guide/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/try-hairstyles-on-your-face/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    }
+  ]
+}
