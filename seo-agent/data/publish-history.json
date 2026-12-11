@@ -1160,5 +1160,19 @@
   "url": null,
   "commit": null,
   "deploy": "n/a"
+ },
+ {
+  "date": "2026-12-10",
+  "recorded_at": "2026-12-11T04:30:50+00:00",
+  "run_id": "48710182495",
+  "run_url": "https://github.com/MadhavSapkota/FitCheckWeb/actions/runs/48710182495",
+  "outcome": "blocked_api",
+  "decision": "blocked: Anthropic API rejected the key (HTTP 401): invalid x-api-key",
+  "keyword": null,
+  "title": null,
+  "slug": null,
+  "url": null,
+  "commit": null,
+  "deploy": "n/a"
  }
 ]
