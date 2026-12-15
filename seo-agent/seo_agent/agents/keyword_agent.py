@@ -90,6 +90,13 @@ def opportunity_estimate(cfg: Config, i: dict[str, Any]) -> tuple[int, list[str]
     return max(0, min(100, score)), why
 
 
+def off_strategy(cfg: Config, kw: str) -> bool:
+    """True for topics the blog deliberately does not write (keyword_research.excluded_features / excluded_patterns)."""
+    if scoring.classify(cfg, kw)[0] in set(cfg.get("keyword_research.excluded_features", [])):
+        return True
+    return any(re.search(p, kw.lower()) for p in cfg.get("keyword_research.excluded_patterns", []))
+
+
 def run(cfg: Config, state: State, pages: list[Page], perf: dict[str, Any] | None, report: dict,
         fallback: bool = False) -> list[dict[str, Any]]:
     gsc = gsc_query_ideas(cfg, perf)
@@ -120,6 +127,7 @@ def run(cfg: Config, state: State, pages: list[Page], perf: dict[str, Any] | Non
     for q, m in gsc.items():
         ideas.setdefault(q, {"keyword": q, "volume": None, "source": "search_console (volume unverified)"}).update(m)
     found = [i for i in ideas.values() if research.relevant(cfg, i["keyword"])]
+    found = [i for i in found if not off_strategy(cfg, i["keyword"])]
     for i in found:
         i["market"] = cfg.get("keyword_research.location")
     report["_market_keys"] = (set(ideas), {i["keyword"] for i in found})  # consumed by run_global (unique counts across markets)

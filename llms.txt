@@ -14,6 +14,11 @@
 - [Virtual outfit try-on](https://fitcheck-fashion.com/virtual-outfit-try-on/): AI previews of you in different outfits
 - [App comparisons](https://fitcheck-fashion.com/compare/): How FitCheck compares with other style apps
 - [Best style apps compared](https://fitcheck-fashion.com/compare/best-style-apps/): Side-by-side comparison of five style and wardrobe apps, based on their Google Play listings
+- [FitCheck vs YouCam Makeup](https://fitcheck-fashion.com/compare/fitcheck-vs-youcam-makeup/): Feature comparison based on the Google Play listing
+- [FitCheck vs Acloset](https://fitcheck-fashion.com/compare/fitcheck-vs-acloset/): Feature comparison based on the Google Play listing
+- [FitCheck vs Whering](https://fitcheck-fashion.com/compare/fitcheck-vs-whering/): Feature comparison based on the Google Play listing
+- [FitCheck vs Alta](https://fitcheck-fashion.com/compare/fitcheck-vs-alta/): Feature comparison based on the Google Play listing
+- [FitCheck vs Fits](https://fitcheck-fashion.com/compare/fitcheck-vs-fits/): Feature comparison based on the Google Play listing
 - [Style guides](https://fitcheck-fashion.com/blog/): Practical outfit, color, makeup and hair guides
 
 ## Style guides
@@ -36,7 +41,7 @@
 - [How to Organize Your Closet: A 6-Step Method That Lasts](https://fitcheck-fashion.com/blog/how-to-organize-your-closet/): A practical six-step method for decluttering, grouping, storing and maintaining your closet, plus ideas for turning what you keep into outfits.
 - [What Should I Wear Today? A Quick 5-Step Way to Decide](https://fitcheck-fashion.com/blog/what-should-i-wear-today/): A quick 5-step method, weather and occasion guidance and reusable outfit formulas to help you decide what to wear today.
 - [What Is My Skin Tone? How to Find Your Depth and Undertone](https://fitcheck-fashion.com/blog/what-is-my-skin-tone/): A practical guide to finding your skin tone depth and undertone at home, with simple checks and ways to use your result for clothes, makeup and hair color.
-- [How to Try Hairstyles on Your Face Before You Commit to a Cut](https://fitcheck-fashion.com/blog/try-hairstyles-on-your-face/): A practical guide to previewing a haircut on your own photo, judging the result honestly, and turning it into a clear brief for your hairdresser.
+- [How to Preview a Haircut Before You Commit to It](https://fitcheck-fashion.com/blog/try-hairstyles-on-your-face/): A practical guide to previewing a haircut on your own photo, judging the result honestly, and turning it into a clear brief for your hairdresser.
 
 ## Policies
 - [Privacy policy](https://fitcheck-fashion.com/privacy.html): How photos, saved looks and Firebase are handled

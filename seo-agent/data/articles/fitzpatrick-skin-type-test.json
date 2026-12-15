@@ -51,7 +51,7 @@
   "cta_text": "Want a cosmetic skin overview and makeup suggestions to go with your quiz result? Try live skin analysis and the live virtual makeup try-on in FitCheck, free on Google Play for Android.",
   "summary": "Try an informal Fitzpatrick skin type self-quiz, learn what types I to VI mean and where the scale falls short, and see why undertone and depth matter more for makeup and color choices.",
   "published": "2026-11-25",
-  "modified": "2026-11-25",
+  "modified": "2026-12-15",
   "serp_snapshot": [],
   "cluster": "skin-analysis",
   "market": "United States",
@@ -63,5 +63,11 @@
     "warnings": [],
     "revisions": 1,
     "polished": true
-  }
+  },
+  "sources": [
+    {
+      "title": "DermNet: Skin phototype",
+      "url": "https://dermnetnz.org/topics/skin-phototype"
+    }
+  ]
 }

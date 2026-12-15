@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+@font-face{font-family:Outfit;src:url('/assets/fonts/outfit-latin.woff2') format('woff2');font-style:normal;font-weight:400 700;font-display:swap}
 /* Blog styles - matches the main site palette (bg #f1efea, ink #30232b, accent #762f4a) and Inter font. */
 @font-face{font-family:Inter;src:url('/assets/fonts/inter-regular.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:Inter;src:url('/assets/fonts/inter-semibold.woff2') format('woff2');font-weight:600;font-display:swap}
@@ -98,3 +98,8 @@ th,td{border-color:var(--line)}
 /* THEME:END */
 
 .bh nav a.cta-sm{display:inline-flex;align-items:center;min-height:44px}
+
+/* Touch targets: header and breadcrumb links at least 44px tall. */
+.bh nav a{display:inline-flex;align-items:center;min-height:44px}
+.crumbs a{display:inline-block;padding:12px 0}.crumbs{margin-bottom:8px}
+@media(max-width:600px){.bh nav{gap:14px}.bh-in{padding-block:8px}}

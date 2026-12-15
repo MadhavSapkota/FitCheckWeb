@@ -9,6 +9,7 @@ import pytest
 from seo_agent import config as config_mod
 from seo_agent import http, landing, main, publisher, quality, reports, research, scoring
 from seo_agent.state import State
+from seo_agent.agents import keyword_agent
 
 from test_agent import fake_body, mock_apis, site  # noqa: F401  (fixture re-export)
 
@@ -142,9 +143,17 @@ def test_shared_words_alone_do_not_lower_or_block(cfg):
     assert not any("partly answered" in w for w in i["score_evidence"]["content_usefulness"])
 
 
+def test_off_strategy_topics_are_not_candidates(cfg):
+    for kw in ("virtual makeup try on app", "makeup virtual try on", "try on clothes online", "what colors go with olive green"):
+        assert keyword_agent.off_strategy(cfg, kw), kw
+    for kw in ("what colors go with clothes", "what to wear with olive pants", "haircut for round face", "does my outfit look good"):
+        assert not keyword_agent.off_strategy(cfg, kw), kw
+
+
 def test_shortlist_reports_landing_duplicate_reason(site, monkeypatch):
     cfg_p = site / "seo-agent" / "seo-config.yaml"
-    cfg_p.write_text(cfg_p.read_text().replace("organic_difficulty_source: dataforseo", "organic_difficulty_source: none"))
+    cfg_p.write_text(cfg_p.read_text().replace("organic_difficulty_source: dataforseo", "organic_difficulty_source: none")
+                     .replace("excluded_features: [makeup-try-on, hairstyle-try-on, outfit-try-on, fashion-generator]", "excluded_features: []"))
     import shutil
     shutil.copy(config_mod.load_config().agent_dir / "landing_pages.yaml", site / "seo-agent" / "landing_pages.yaml")
     (site / "ai-makeup-assistant").mkdir()

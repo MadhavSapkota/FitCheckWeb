@@ -6,6 +6,7 @@ enabled: true
 
 pages:
   - slug: ai-outfit-checker
+    compare: {href: "/compare/best-style-apps/", text: "Compare style apps side by side"}
     nav: AI Outfit Checker
     features: [outfit-checker, trends]
     # Tool-intent queries this page satisfies. Blog guides on informational queries ("does my outfit look good")
@@ -53,6 +54,8 @@ pages:
           <li>Show the whole outfit from head to toe, including shoes.</li>
           <li>Stand straight with the camera at about chest height so proportions are not distorted.</li>
           <li>Use a plain background when you can, so the outfit is the focus.</li></ul>
+      - h2: "Rate my outfit: an illustrative example"
+        html: "<p>This is a made-up example to show how to read feedback. It is not a real app result.</p><p><strong>The outfit:</strong> cream sweater, straight blue jeans, white sneakers.</p><ul><li><strong>Color match:</strong> cream, mid-blue and white are calm and easy together. One warmer accent, such as a tan bag or belt, would add interest.</li><li><strong>Proportion:</strong> a roomy sweater over straight jeans can hide the waist. Try a small front tuck.</li><li><strong>Overall balance:</strong> the sneakers keep it casual. For a dinner, loafers would raise the level without changing anything else.</li></ul><p>Change one thing, take a second photo in the same light, and compare the two.</p>"
     benefits:
       - {title: "A quick second opinion.", text: "Get an instant fit check instead of second-guessing in the mirror."}
       - {title: "Specific, practical tips.", text: "Feedback points to concrete changes like shoes, color contrast, or fit balance."}
@@ -64,6 +67,7 @@ pages:
       - "FitCheck does not give size recommendations, take body measurements, or sell clothes."
       - "The app is available on Android. An iOS version is coming soon."
     faqs:
+      - {q: "Can I rate my outfit for free?", a: "FitCheck is free to download on Google Play for Android, and no sign-up is needed to start. An iOS version is coming soon."}
       - {q: "How does an AI outfit checker rate my outfit?", a: "You take or upload a full-body photo and FitCheck gives the outfit an AI style score with a breakdown of color match, proportion, and overall balance, plus suggestions on what to adjust."}
       - {q: "Is the outfit score accurate?", a: "Treat it as a second opinion rather than a fact. Style is personal, and the score is meant to point out color, fit balance, and accessory ideas you can decide on yourself."}
       - {q: "What kind of photo works best?", a: "A clear, well-lit, head-to-toe photo that includes your shoes, taken without filters, gives the outfit checker the most to work with."}
@@ -74,6 +78,7 @@ pages:
       button: "Check My Outfit"
 
   - slug: ai-makeup-assistant
+    compare: {href: "/compare/fitcheck-vs-youcam-makeup/", text: "FitCheck vs YouCam Makeup"}
     nav: AI Makeup Assistant & Try-On
     features: [makeup-assistant, makeup-try-on]
     targets: [ai makeup assistant, makeup assistant app, ai makeup advisor, ai makeup app, virtual makeup try on,
@@ -108,6 +113,8 @@ pages:
           works with your live camera, so you can preview looks on your own face and get guidance while you apply.</p>
           <p>For the most useful preview, use even, natural light: warm indoor bulbs can make shades look more orange,
           and strong overhead light exaggerates shadows.</p>
+      - h2: "A simple way to compare two looks"
+        html: "<p>Take both photos facing the same window, a few minutes apart, so the light does not change. Change only one thing between them, such as the lip color. Then ask which look suits where you are going, and which one you could repeat on a busy morning.</p><p>For more on judging a preview, read the <a href=\"/blog/makeup-virtual-try-on-guide/\">makeup virtual try-on guide</a>.</p>"
     benefits:
       - {title: "Personal, not generic.", text: "Feedback is about your face and your look, not a one-size-fits-all tutorial."}
       - {title: "Try before you commit.", text: "Preview makeup live with your camera before a full application."}
@@ -128,6 +135,7 @@ pages:
       button: "Try the Makeup Assistant"
 
   - slug: ai-hairstyle-try-on
+    compare: {href: "/compare/fitcheck-vs-youcam-makeup/", text: "FitCheck vs YouCam Makeup"}
     nav: AI Hairstyle Try-On
     features: [hairstyle-try-on, hairstyle-recommendations, hair-analysis]
     targets: [ai hairstyle try on, hairstyle try on app, virtual hairstyle try on, hairstyle simulator, ai hair analysis,
@@ -182,6 +190,7 @@ pages:
       button: "Try Hairstyles On Me"
 
   - slug: digital-wardrobe
+    compare: {href: "/compare/fitcheck-vs-whering/", text: "FitCheck vs Whering"}
     nav: Digital Wardrobe
     features: [wardrobe]
     targets: [digital wardrobe app, digital wardrobe, virtual closet app, wardrobe organizer app, closet organizer app,
@@ -212,6 +221,8 @@ pages:
           <p>A capsule wardrobe is a small set of versatile pieces that mix and match. Start with a neutral base (for
           example navy, gray, cream, or black), add two or three accent colors, and choose pieces that work at least
           three ways. Saving your outfits makes it easy to see which pieces earn their place.</p>
+      - h2: "A first week with your digital closet"
+        html: "<p>Do not try to record everything on day one. Each time you like an outfit, save it. After a week you will have the combinations you really wear, which is a better starting point than a full inventory.</p><p>Then sort them by occasion and look for gaps. If work has one saved look and weekends have six, that tells you where to spend your attention. If you want item-by-item tracking with cost-per-wear, FitCheck does not do that; see <a href=\"/compare/fitcheck-vs-acloset/\">FitCheck vs Acloset</a>.</p>"
     benefits:
       - {title: "Less morning stress.", text: "Outfits are already planned when you need them."}
       - {title: "See what you own.", text: "Your best combinations are saved in one place."}
@@ -231,6 +242,7 @@ pages:
       button: "Get the Digital Wardrobe"
 
   - slug: virtual-outfit-try-on
+    compare: {href: "/compare/fitcheck-vs-alta/", text: "FitCheck vs Alta"}
     nav: Virtual Outfit Try-On
     features: [outfit-try-on, fashion-generator]
     targets: [virtual outfit try on, virtual outfit try on app, ai outfit try on, ai outfit generator, ai fashion generator,
@@ -268,6 +280,8 @@ pages:
           specific garment will fit.</p>
           <p>When you have put together a real outfit inspired by a preview, take a photo and use the
           <a href="/ai-outfit-checker/">AI outfit checker</a> to get a style score and tips on fit, color, and balance.</p>
+      - h2: "What to check in a preview image"
+        html: "<p>Look at color first: does it suit your skin and hair? Then look at the overall shape, such as long over slim or relaxed over relaxed. Ignore details like the exact drape, seams or length, because an AI image cannot tell you how a real garment will fit.</p>"
     benefits:
       - {title: "See it on you.", text: "Preview styles on yourself rather than on a model."}
       - {title: "Fast inspiration.", text: "Explore several aesthetics in minutes."}
@@ -320,6 +334,8 @@ pages:
           <p>FitCheck's skin analysis is cosmetic guidance for beauty and makeup. It is not medical advice, it does not
           diagnose skin conditions, and it is not a substitute for a dermatologist. If you have concerns about a mole,
           rash, acne, or any change in your skin, see a dermatologist or doctor.</p>
+      - h2: "Take the same photo each time"
+        html: "<p>Skin looks different under a warm bulb, an office tube and daylight. If you want to compare results, face the same window at a similar time of day, turn off beauty filters and hold the camera at eye level. Differences between two readings often come from the light, not from your skin.</p>"
     benefits:
       - {title: "Live and quick.", text: "Get a skin overview from your camera in moments."}
       - {title: "Better shade choices.", text: "Use tone and undertone tips when picking makeup."}

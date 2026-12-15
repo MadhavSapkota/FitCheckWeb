@@ -149,13 +149,15 @@ def build() -> list[Path]:
         pick = lambda items: "".join(f"<li><strong>{e(i['title'])}</strong> {e(i['text'])}</li>" for i in items)  # noqa: E731
         faq_html, faq_node = _faq(p["faqs"])
         rival_plus = extra["plus_rival"][p["slug"]]
+        mine = [i for i in fc_plus if i["title"] in p.get("fitcheck_points", [])] or fc_plus
         plus = (
             f'<section aria-labelledby="pp-h"><h2 id="pp-h">Plus points: FitCheck vs {e(r)}</h2><div class="pp-grid">'
-            f'<div class="pp-card pp-fc"><div class="pp-head">{_icon("fitcheck", "FitCheck", 44)}<div><h3>FitCheck plus points</h3><p>{len(fc_plus)} things it does</p></div></div>{_points(fc_plus, "pp-dark")}</div>'
+            f'<div class="pp-card pp-fc"><div class="pp-head">{_icon("fitcheck", "FitCheck", 44)}<div><h3>FitCheck plus points</h3><p>Most relevant next to {e(r)}</p></div></div>{_points(mine, "pp-dark")}</div>'
             f'<div class="pp-card"><div class="pp-head">{_icon(_stem(p), r, 44)}<div><h3>{e(r)} plus points</h3><p>{len(rival_plus)} things its listing describes</p></div></div>{_points(rival_plus, "")}</div>'
             f'</div></section>')
         body = (
-            f'<section><h2>The short answer</h2>' + "".join(f"<p>{e(x)}</p>" for x in p["quick"]) + "</section>" + plus
+            f'<section><h2>The short answer</h2>' + "".join(f"<p>{e(x)}</p>" for x in p["quick"]) + "</section>"
+            + (f'<section><h2>Which one fits your situation?</h2><p>{e(p["situation"])}</p></section>' if p.get("situation") else "") + plus
             + f'<section aria-labelledby="table-h"><h2 id="table-h">FitCheck vs {e(r)} at a glance</h2>{table}'
             f'<p class="cmp-note">{e(r)} details are taken from its <a href="{e(p["source_url"])}" target="_blank" rel="noopener nofollow">Google Play listing</a>, '
             f'checked on {e(checked)}. "Not mentioned" means the listing does not describe that feature; it may still exist in the app.</p></section>'
@@ -172,7 +174,7 @@ def build() -> list[Path]:
                 f'<nav class="lp-more" aria-label="More comparisons"><h2>More comparisons</h2><ul>{others}<li><a href="/compare/">All comparisons</a></li></ul></nav>')
         graph = [
             {"@type": "WebPage", "@id": url, "url": url, "name": p["title"], "description": p["meta"], "inLanguage": "en",
-             "isPartOf": site, "author": team, "dateModified": data["checked"]},
+             "isPartOf": site, "author": team, "dateModified": data.get("modified", data["checked"])},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": base + "/"},
                 {"@type": "ListItem", "position": 2, "name": "Compare apps", "item": iurl},
@@ -218,7 +220,7 @@ def build() -> list[Path]:
             f'<section aria-labelledby="plus-h"><h2 id="plus-h">{len(fc_plus)} FitCheck plus points</h2>'
             f'<div class="pp-card pp-fc pp-wide">{_points(fc_plus, "pp-dark pp-cols")}</div></section>'
             f'<section aria-labelledby="t5-h"><h2 id="t5-h">FitCheck vs five top style apps, feature by feature</h2>'
-            f'<div class="cmp-scroll"><table class="cmp-table cmp-wide"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p class="swipe-hint">Swipe the table sideways to see all the apps.</p><div class="cmp-scroll"><table class="cmp-table cmp-wide"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p class="cmp-note">Details about the other apps come from their Google Play listings ({srcs}), checked on {e(checked)}. '
             f'"Not mentioned" means the listing does not describe that feature; it may still exist in the app.</p></section>'
             f'<section><h2>Where the other apps lead</h2><ul class="lp-list">{pick(t5["others_lead"])}</ul></section>'
@@ -233,7 +235,7 @@ def build() -> list[Path]:
                  + "".join(_icon(_stem(a), a["rival"], 72) for a in apps) + "</div>")
         graph = [
             {"@type": "WebPage", "@id": url, "url": url, "name": t5["title"], "description": t5["meta"], "inLanguage": "en",
-             "isPartOf": site, "author": team, "dateModified": data["checked"]},
+             "isPartOf": site, "author": team, "dateModified": data.get("modified", data["checked"])},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": base + "/"},
                 {"@type": "ListItem", "position": 2, "name": "Compare apps", "item": iurl},

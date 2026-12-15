@@ -107,6 +107,7 @@ def render(cfg: Config, p: dict[str, Any], articles: dict[str, Any]) -> str:
         "hero_cta": cta("hero", p["cta"]["button"]), "images": imgs, "steps": steps,
         "steps_title": e(p.get("steps_title", "How it works")), "sections": sections, "benefits": benefits,
         "limits": limits, "limits_title": e(p.get("limits_title", "Good to know")), "faq_html": faq_html,
+        "compare_html": (f'<p class="small"><a href="{e(p["compare"]["href"])}">{e(p["compare"]["text"])}</a></p>' if p.get("compare") else ""),
         "guides_html": guides_html, "other_features": other_html, "cta_title": e(p["cta"]["title"]),
         "cta_text": e(p["cta"]["text"]), "end_cta": cta("end", p["cta"]["button"]),
     })

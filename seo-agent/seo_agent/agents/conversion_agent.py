@@ -62,15 +62,25 @@ def landing_link(cfg: Config, article: dict[str, Any]) -> dict[str, str] | None:
 
 
 def landing_html(cfg: Config, article: dict[str, Any]) -> str:
+    out = ""
     link = landing_link(cfg, article)
-    if not link:
-        return ""
-    return f'<p class="small">Learn more: <a href="{html.escape(link["href"])}">how FitCheck\'s {html.escape(link["title"].lower())} works</a></p>'
+    if link:
+        out += (f'<p class="small">Learn more about <a href="{html.escape(link["href"])}">FitCheck\'s '
+                f'{html.escape(link["title"].lower())}</a></p>')
+    cmp_ = ((cfg.get("features") or {}).get(feature_of(cfg, article) or "") or {}).get("compare")
+    if cmp_ and (cfg.site_root / cmp_["href"].strip("/") / "index.html").exists():
+        out += f'<p class="small"><a href="{html.escape(cmp_["href"])}">{html.escape(cmp_["title"])}</a></p>'
+    return out
+
+
+INLINE_LEADS = ("Want a quick second opinion?", "Rather see it on your own photo?", "Still undecided?",
+                "Want to check this on yourself?")
 
 
 def inline_cta(cfg: Config, article: dict[str, Any]) -> str:
     c = choose(article, cfg)
-    return (f'<aside class="inline-cta" aria-label="Try the app"><p><strong>Want a quick second opinion?</strong> '
+    lead = INLINE_LEADS[sum(article["slug"].encode()) % len(INLINE_LEADS)]
+    return (f'<aside class="inline-cta" aria-label="Try the app"><p><strong>{lead}</strong> '
             f'{html.escape(c["feature"])}</p>{button_html(cfg, c["button"], "inline", article["slug"])}</aside>')
 
 

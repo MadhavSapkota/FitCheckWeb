@@ -25,10 +25,10 @@
     }
   ],
   "feature": "hairstyle-try-on",
-  "h1": "How to Try Hairstyles on Your Face Before You Commit to a Cut",
+  "h1": "How to Preview a Haircut Before You Commit to It",
   "intent": "informational",
   "keyword": "try hairstyles on my face",
-  "meta_description": "Want to see a haircut on you before you book? Learn how to take a good photo, preview styles with AI, judge the result and brief your hairdresser.",
+  "meta_description": "Not sure about a new cut? Preview a haircut with photos, face-shape cues and AI images, then brief your stylist clearly so there are no surprises.",
   "metrics": {
     "difficulty": null,
     "gsc_impressions_28d": null,
@@ -43,7 +43,7 @@
     "source": "google_ads_keyword_planner",
     "volume": 590
   },
-  "modified": "2026-11-24",
+  "modified": "2026-12-15",
   "published": "2026-11-03",
   "quality_gate": {
     "keyword_density": 0.0,
@@ -63,5 +63,5 @@
   "serp_snapshot": [],
   "slug": "try-hairstyles-on-your-face",
   "summary": "A practical guide to previewing a haircut on your own photo, judging the result honestly, and turning it into a clear brief for your hairdresser.",
-  "title": "Try Hairstyles on My Face: How to Preview a Cut First"
+  "title": "How to Preview a Haircut Before You Commit"
 }

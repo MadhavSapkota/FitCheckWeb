@@ -6,6 +6,8 @@
 # - Every statement about FitCheck must match seo_agent/app_facts.yaml (and its not_offered_do_not_claim list).
 # - Re-read every source_url before changing `checked`.
 checked: "2026-11-16"
+# Date the page text last changed (checked = date the store listings were last read).
+modified: "2026-12-15"
 
 features:
   - {href: "/ai-outfit-checker/", text: "AI Outfit Checker"}
@@ -37,6 +39,8 @@ index:
 pages:
   # ------------------------------------------------------------------ YouCam Makeup
   - slug: fitcheck-vs-youcam-makeup
+    fitcheck_points: ["Instant outfit score", "A clear breakdown", "Makeup feedback", "Live makeup try-on", "Hairstyle try-on"]
+    situation: "Say you have a dinner tonight. If you want the photo of yourself to look polished for posting, that is an editing job and YouCam Makeup is built for it. If you want to know whether the lipstick, hair and outfit work together in person, FitCheck is the closer fit, because it comments on what you are wearing without retouching it."
     rival: "YouCam Makeup"
     developer: "Perfect Mobile Corp."
     source_url: "https://play.google.com/store/apps/details?id=com.cyberlink.youcammakeup"
@@ -85,6 +89,8 @@ pages:
 
   # ------------------------------------------------------------------ Acloset
   - slug: fitcheck-vs-acloset
+    fitcheck_points: ["Instant outfit score", "Easy fixes", "On-device scoring", "Closet and planning", "Free to start"]
+    situation: "The difference is effort up front. Acloset pays off after you have added your clothes, which suits someone who enjoys cataloging and wants to know what each piece costs per wear. FitCheck suits someone who is already dressed and wants an answer now, and who only needs to save the looks that worked."
     rival: "Acloset"
     developer: "Acloset"
     source_url: "https://play.google.com/store/apps/details?id=com.looko.acloset"
@@ -135,6 +141,8 @@ pages:
 
   # ------------------------------------------------------------------ Whering
   - slug: fitcheck-vs-whering
+    fitcheck_points: ["Instant outfit score", "Live camera check", "Easy fixes", "Style exploration", "Closet and planning"]
+    situation: "Whering answers questions about your closet as a whole, such as what you rarely wear and what to pack. FitCheck answers a question about one outfit: does this work, and what would improve it. If your problem is too many unworn clothes, start with Whering. If it is doubt at the mirror, start with FitCheck."
     rival: "Whering"
     developer: "Whering Ltd"
     source_url: "https://play.google.com/store/apps/details?id=com.whering.app"
@@ -185,6 +193,8 @@ pages:
 
   # ------------------------------------------------------------------ Alta
   - slug: fitcheck-vs-alta
+    fitcheck_points: ["Instant outfit score", "A clear breakdown", "Outfit try-on", "Style exploration", "Hair and skin analysis"]
+    situation: "Alta works forward from your closet: it proposes what to wear. FitCheck works backward from what you put on: it tells you how it turned out. Frequent travelers who want packing lists and purchase suggestions will get more from Alta. People who like choosing their own outfits but want a check may prefer FitCheck."
     rival: "Alta"
     developer: "Alta Daily"
     source_url: "https://play.google.com/store/apps/details?id=com.alta"
@@ -234,6 +244,8 @@ pages:
 
   # ------------------------------------------------------------------ Fits
   - slug: fitcheck-vs-fits
+    fitcheck_points: ["Instant outfit score", "Easy fixes", "Makeup feedback", "Hairstyle try-on", "Closet and planning"]
+    situation: "Fits is a record and a planner, useful if you like looking back over what you wore and building outfits by swiping. FitCheck is a second pair of eyes on the finished look, including hair and makeup. Someone who plans a week ahead may want Fits; someone deciding in the last five minutes may want FitCheck."
     rival: "Fits"
     developer: "L. & J. Henne UG"
     source_url: "https://play.google.com/store/apps/details?id=de.lhenne.fits"

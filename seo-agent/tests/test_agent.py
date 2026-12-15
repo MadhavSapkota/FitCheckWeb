@@ -245,14 +245,14 @@ def test_search_console_queries_without_keyword_planner(site, monkeypatch):
     _free_mode(site)
     mock_apis(monkeypatch)
     monkeypatch.setattr(research, "discover", lambda cfg, seeds=None: (_ for _ in ()).throw(research.NoProvider("no Ads API")))
-    perf = {"queries_28d": [{"query": "what colors go with olive green pants", "impressions": 80, "clicks": 1, "ctr": 0.01, "position": 14.0},
+    perf = {"queries_28d": [{"query": "what to wear with olive green pants", "impressions": 80, "clicks": 1, "ctr": 0.01, "position": 14.0},
                             {"query": "fit check meaning", "impressions": 5, "clicks": 0, "ctr": 0, "position": 40.0}]}
     from seo_agent.agents import analytics_agent
     monkeypatch.setattr(analytics_agent, "search_performance", lambda cfg, report: perf)
     monkeypatch.setattr(analytics_agent, "suggestions", lambda *a: [])
     assert main.main(["run"]) == 0
     st = json.loads((site / "seo-agent" / "data" / "state.json").read_text())
-    kw = st["keywords"]["what colors go with olive green pants"]
+    kw = st["keywords"]["what to wear with olive green pants"]
     assert kw["decision"].startswith("published") and kw["latest"]["volume"] is None
     assert st["keywords"]["fit check meaning"]["decision"] == "rejected_volume_unverified_and_little_search_console_evidence"
 

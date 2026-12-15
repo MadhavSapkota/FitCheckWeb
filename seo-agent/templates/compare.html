@@ -99,6 +99,19 @@ main.landing>section>ul.cmp-cards{max-width:none;grid-template-columns:repeat(3,
 .cmp-bars li.fc .bar-fill{background:var(--primary)}
 .bar-n{font:700 22px/1 var(--disp);text-align:right}.bar-n small{font-size:13px;color:#777;font-weight:500}
 @media(max-width:600px){.cmp-bars li{grid-template-columns:1fr 70px}.bar-track{grid-column:1/-1;order:3}}
+.swipe-hint{display:none}
+@media(max-width:640px){
+.cmp-table:not(.cmp-wide),.cmp-table:not(.cmp-wide) thead,.cmp-table:not(.cmp-wide) tbody{display:block;overflow:visible}
+.cmp-table:not(.cmp-wide) tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.cmp-table:not(.cmp-wide) th,.cmp-table:not(.cmp-wide) td{min-width:0;padding:10px;font-size:14px;overflow-wrap:anywhere}
+.cmp-table:not(.cmp-wide) thead th:first-child{display:none}
+.cmp-table:not(.cmp-wide) tbody th{grid-column:1/-1;background:var(--soft)}
+.cmp-scroll .cmp-table{min-width:660px}
+.cmp-scroll .cmp-table th,.cmp-scroll .cmp-table td{min-width:96px;padding:10px 8px;font-size:13px}
+.cmp-scroll tbody th[scope=row]{min-width:112px;max-width:112px}
+.cmp-scroll .app-ico-sm{display:none}
+.swipe-hint{display:block;font-size:14px;margin:0 0 8px}
+}
 </style>
 {{analytics}}
 <script type="application/ld+json">{{jsonld}}</script>

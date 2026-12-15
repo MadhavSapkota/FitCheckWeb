@@ -77,6 +77,13 @@ def ensure_entities(graph: list[dict[str, Any]], cfg: Config) -> list[dict[str, 
     return graph + [n for n in entity_nodes(cfg) if n["@id"] not in have]
 
 
+def sources_html(a: dict[str, Any]) -> str:
+    """Owner-added references (article JSON "sources"). The writer model never supplies these."""
+    items = "".join(f'<li><a href="{html.escape(x["url"])}" target="_blank" rel="noopener">{html.escape(x["title"])}</a></li>'
+                    for x in a.get("sources", []) if str(x.get("url", "")).startswith("https://"))
+    return f'<section class="related"><h2>Further reading</h2><ul>{items}</ul></section>' if items else ""
+
+
 def render_article(cfg: Config, a: dict[str, Any], related: list[dict[str, str]]) -> str:
     url = article_url(cfg, a["slug"])
     brand = cfg.get("project.brand_on_site", "FitCheck AI")
@@ -96,7 +103,7 @@ def render_article(cfg: Config, a: dict[str, Any], related: list[dict[str, str]]
     words = len(tokens(re.sub(r"<[^>]+>", " ", body)))
     graph: list[dict[str, Any]] = [
         {"@type": "Article", "@id": url + "#article", "isPartOf": {"@id": cfg.base_url + "/#website"},
-         "image": [cfg.base_url + "/assets/social-card.jpg"], "headline": a["title"], "description": a["meta_description"],
+         "image": [cfg.base_url + "/assets/social-card.jpg"], "headline": a["h1"], "description": a["meta_description"],
          "datePublished": a["published"], "dateModified": a["modified"], "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "inLanguage": cfg.get("keyword_research.language"),
          "author": {"@type": "Organization", "name": "FitCheck Team", "url": cfg.base_url + "/about/",
                     "parentOrganization": {"@id": cfg.base_url + "/#org"}},
@@ -121,6 +128,7 @@ def render_article(cfg: Config, a: dict[str, Any], related: list[dict[str, str]]
         "related_html": related_html(related),
         "cta_button": conversion_agent.button_html(cfg, cta["button"], "end", a["slug"]),
         "feature_link": conversion_agent.landing_html(cfg, a),
+        "sources_html": sources_html(a),
         "analytics": analytics_snippet(cfg),
     })
 

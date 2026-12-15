@@ -161,7 +161,7 @@ Requirements:
   Put them ONLY in the faqs field: no FAQ heading or FAQ section inside body_html (the page renders it).
 Return JSON: {{"title": "SEO title <= 60 chars", "meta_description": "140-155 chars, compelling, no quotes",
 "h1": str, "body_html": str, "faqs": [{{"question": str, "answer": str}}],
-"cta_text": "one sentence inviting the reader to try the app, factual per APP_FACTS", "summary": "one sentence for the blog index"}}"""
+"cta_text": "one sentence inviting the reader to try the app, specific to this article topic (no stock phrasing), factual per APP_FACTS", "summary": "one sentence for the blog index"}}"""
     return _json_call(cfg.get("content.model"), _sys(cfg), user)
 
 
