@@ -1328,5 +1328,19 @@
   "url": "https://fitcheck-fashion.com/blog/bang-hairstyles-for-square-faces/",
   "commit": "8fe1e545039f7d6bb6781b28e20e8c3970080367",
   "deploy": "live"
+ },
+ {
+  "date": "2026-12-15",
+  "recorded_at": "2026-12-16T00:53:24+00:00",
+  "run_id": "49679203365",
+  "run_url": "https://github.com/MadhavSapkota/FitCheckWeb/actions/runs/49679203365",
+  "outcome": "published",
+  "decision": "published /blog/haircuts-for-oval-faces-men/ for 'haircuts for oval faces male' (feature hairstyle-recommendations, score 67.2) after 1 revision(s) + polish. Selected because: Strongest eligible keyword across 10 markets: 1,900 searches/month in United States, Google Ads competition LOW, stage 1: ranking opportunity 65 (>= 60 required), relevance 70, score 67.2; the highest-scoring keyword (demand",
+  "keyword": "haircuts for oval faces male",
+  "title": "Haircuts for Oval Faces Male: Best Styles & Barber Tips",
+  "slug": "haircuts-for-oval-faces-men",
+  "url": "https://fitcheck-fashion.com/blog/haircuts-for-oval-faces-men/",
+  "commit": "cf85e9f90ad292f37dfb64e5dbbc6f42867907da",
+  "deploy": "live"
  }
 ]
