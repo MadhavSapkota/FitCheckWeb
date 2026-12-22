@@ -1580,5 +1580,19 @@
   "url": null,
   "commit": null,
   "deploy": "n/a"
+ },
+ {
+  "date": "2026-12-21",
+  "recorded_at": "2026-12-22T04:43:51+00:00",
+  "run_id": "50968396899",
+  "run_url": "https://github.com/MadhavSapkota/FitCheckWeb/actions/runs/50968396899",
+  "outcome": "skipped_no_candidate",
+  "decision": "skip: no keyword met the feature-relevance, score, volume, intent and duplicate checks (see 'Keywords by feature' for reasons)",
+  "keyword": null,
+  "title": null,
+  "slug": null,
+  "url": null,
+  "commit": null,
+  "deploy": "n/a"
  }
 ]
