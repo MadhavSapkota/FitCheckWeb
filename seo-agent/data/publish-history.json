@@ -1650,5 +1650,19 @@
   "url": "https://fitcheck-fashion.com/blog/what-is-a-fit-check/",
   "commit": "8183d6619a80a6ef74dcacbae4f15aae6dd8c65f",
   "deploy": "live"
+ },
+ {
+  "date": "2026-12-24",
+  "recorded_at": "2026-12-25T00:37:18+00:00",
+  "run_id": "51690406819",
+  "run_url": "https://github.com/MadhavSapkota/FitCheckWeb/actions/runs/51690406819",
+  "outcome": "skipped_no_candidate",
+  "decision": "skip: no keyword met the feature-relevance, score, volume, intent and duplicate checks (see 'Keywords by feature' for reasons)",
+  "keyword": null,
+  "title": null,
+  "slug": null,
+  "url": null,
+  "commit": null,
+  "deploy": "n/a"
  }
 ]
