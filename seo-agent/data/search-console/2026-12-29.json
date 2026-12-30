@@ -1,0 +1,367 @@
+{
+  "end_date": "2026-12-27",
+  "totals_7d": {
+    "clicks": 11,
+    "impressions": 3207,
+    "ctr": 0.0034299968818210166
+  },
+  "totals_28d": {
+    "clicks": 23,
+    "impressions": 5861,
+    "ctr": 0.0039242450093840645
+  },
+  "top_queries_28d": [
+    {
+      "query": "fit check",
+      "clicks": 1,
+      "impressions": 927,
+      "ctr": 0.0010787486515641855,
+      "position": 11.234088457389428
+    },
+    {
+      "query": "fitcheck",
+      "clicks": 4,
+      "impressions": 464,
+      "ctr": 0.008620689655172414,
+      "position": 9
+    },
+    {
+      "query": "oval face shape hairstyles male",
+      "clicks": 0,
+      "impressions": 132,
+      "ctr": 0,
+      "position": 12.356060606060606
+    },
+    {
+      "query": "fit chek",
+      "clicks": 0,
+      "impressions": 117,
+      "ctr": 0,
+      "position": 6.743589743589744
+    },
+    {
+      "query": "fitcheck look",
+      "clicks": 0,
+      "impressions": 79,
+      "ctr": 0,
+      "position": 8.531645569620252
+    },
+    {
+      "query": "fit check look",
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0,
+      "position": 8.054794520547945
+    },
+    {
+      "query": "oval face shape hairstyles men",
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 21.47222222222222
+    },
+    {
+      "query": "what colours look good with grey clothes",
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 17.694444444444443
+    },
+    {
+      "query": "fit cek",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 6.117647058823529
+    },
+    {
+      "query": "fits check",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 10.53125
+    },
+    {
+      "query": "oval face hairstyles men",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 22.129032258064516
+    },
+    {
+      "query": "fit check app",
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": 0.037037037037037035,
+      "position": 7.222222222222222
+    },
+    {
+      "query": "what matches with grey",
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 40.65384615384615
+    },
+    {
+      "query": "fitcheck app",
+      "clicks": 1,
+      "impressions": 24,
+      "ctr": 0.041666666666666664,
+      "position": 7.25
+    },
+    {
+      "query": "bangs for square face",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 19.272727272727273
+    },
+    {
+      "query": "best haircut for oval face male",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 38.22727272727273
+    },
+    {
+      "query": "fit check or fitcheck",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 8.761904761904763
+    },
+    {
+      "query": "oval shape face hairstyle male",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 10.947368421052632
+    },
+    {
+      "query": "oval face haircut men",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 17.22222222222222
+    },
+    {
+      "query": "oval face shape hairstyles man",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 26
+    },
+    {
+      "query": "fit cheek",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 6.0588235294117645
+    },
+    {
+      "query": "fitcheck or fit check",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 7.529411764705882
+    },
+    {
+      "query": "fitzpatrick skin type test",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 62.0625
+    },
+    {
+      "query": "good haircuts for oval faces men",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 26.0625
+    },
+    {
+      "query": "haircuts for oval shaped face men",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 12.9375
+    }
+  ],
+  "top_pages_28d": [
+    {
+      "page": "https://fitcheck-fashion.com/",
+      "clicks": 19,
+      "impressions": 2533,
+      "ctr": 0.007500986971969996,
+      "position": 9.534544018949862
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/haircuts-for-oval-faces-men/",
+      "clicks": 2,
+      "impressions": 1599,
+      "ctr": 0.0012507817385866166,
+      "position": 19.121951219512194
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-colors-go-with-grey/",
+      "clicks": 1,
+      "impressions": 438,
+      "ctr": 0.00228310502283105,
+      "position": 13.915525114155251
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-is-my-skin-tone/",
+      "clicks": 0,
+      "impressions": 379,
+      "ctr": 0,
+      "position": 22.87862796833773
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/bang-hairstyles-for-square-faces/",
+      "clicks": 0,
+      "impressions": 283,
+      "ctr": 0,
+      "position": 13.777385159010601
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/fitcheck-vs-fits/",
+      "clicks": 0,
+      "impressions": 115,
+      "ctr": 0,
+      "position": 7.939130434782609
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/fitzpatrick-skin-type-test/",
+      "clicks": 0,
+      "impressions": 62,
+      "ctr": 0,
+      "position": 32.95161290322581
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/best-style-apps/",
+      "clicks": 1,
+      "impressions": 57,
+      "ctr": 0.017543859649122806,
+      "position": 12.017543859649123
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-colors-go-with-burgundy/",
+      "clicks": 0,
+      "impressions": 51,
+      "ctr": 0,
+      "position": 23.49019607843137
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/haircuts-for-heart-shaped-face/",
+      "clicks": 0,
+      "impressions": 50,
+      "ctr": 0,
+      "position": 21.64
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/makeup-virtual-try-on-guide/",
+      "clicks": 0,
+      "impressions": 41,
+      "ctr": 0,
+      "position": 46.51219512195122
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 8.942857142857143
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-should-i-wear-today/",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 59.15625
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-makeup-suits-my-face/",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 65.22222222222223
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 9.73913043478261
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/does-my-outfit-look-good/",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 44.95454545454545
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/fitcheck-vs-whering/",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 12.333333333333334
+    },
+    {
+      "page": "https://fitcheck-fashion.com/ai-outfit-checker/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 78.33333333333333
+    },
+    {
+      "page": "https://fitcheck-fashion.com/about/",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 10.083333333333334
+    },
+    {
+      "page": "https://fitcheck-fashion.com/digital-wardrobe/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 44.5
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/fitcheck-vs-acloset/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 11.857142857142858
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/fitcheck-vs-alta/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 8.571428571428571
+    },
+    {
+      "page": "https://fitcheck-fashion.com/compare/fitcheck-vs-youcam-makeup/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 6.428571428571429
+    },
+    {
+      "page": "https://fitcheck-fashion.com/blog/what-haircut-looks-good-on-me/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 43.666666666666664
+    },
+    {
+      "page": "https://fitcheck-fashion.com/ai-hairstyle-try-on/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 55.6
+    }
+  ]
+}
